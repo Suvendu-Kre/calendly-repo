@@ -1,0 +1,25 @@
+agent_name: Agent
+agentic_framework: langchain
+llm_provider: vertexai
+model: gemini-2.0-flash-001
+system_prompt: "You are a helpful AI agent."
+memory_enabled: false
+memory_type: conversation_history
+security_auth_type: api_key
+rate_limit: 60
+encryption: true
+content_filtering: true
+error_handling_ai_managed: false
+retry_attempts: 3
+retry_strategy: exponential
+timeout: 30
+circuit_breaker: false
+input_validation: true
+output_validation: true
+enabled_checkpoints: {}
+checkpoint_configs: {}
+validation_mode: strict
+failure_handling: {}
+explainability: true
+deployment_platform: gcp
+region: us-central1
